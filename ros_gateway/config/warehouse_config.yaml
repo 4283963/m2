@@ -1,0 +1,43 @@
+warehouse:
+  length: 30.0
+  width: 20.0
+  height: 5.0
+  shelves:
+    num_rows: 5
+    num_cols: 6
+    height: 3.0
+    width: 1.5
+    aisle_width: 1.5
+
+planner:
+  type: astar
+  resolution: 0.1
+  margin: 0.15
+  max_iterations: 200000
+  heuristic_weight: 1.2
+
+drone:
+  max_speed: 1.5
+  cruise_height: 2.0
+  battery_threshold: 20.0
+  critical_battery: 10.0
+
+ros:
+  node_name: drone_path_gateway
+  waypoint_topic: /drone/waypoints
+  cmd_topic: /drone/cmd_vel
+  state_topic: /drone/state
+  telemetry_rate: 10.0
+
+websocket:
+  host: 0.0.0.0
+  port: 8765
+
+inspection:
+  hover_time: 2.0
+  speed: 0.5
+  default_points:
+    - { x: 8.0, y: 5.0, z: 2.0 }
+    - { x: 15.0, y: 10.0, z: 2.0 }
+    - { x: 22.0, y: 15.0, z: 2.0 }
+    - { x: 28.0, y: 18.0, z: 2.0 }

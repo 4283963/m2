@@ -1,0 +1,38 @@
+[
+{
+  "directory": "/Users/kl/Documents/trae_projects/m2/planner_engine/build",
+  "command": "/usr/bin/c++  -I/Users/kl/Documents/trae_projects/m2/planner_engine/include -O3 -DNDEBUG -std=gnu++17 -arch arm64 -Wall -Wextra -Wpedantic -O3 -o CMakeFiles/planner_engine.dir/src/grid_map.cpp.o -c /Users/kl/Documents/trae_projects/m2/planner_engine/src/grid_map.cpp",
+  "file": "/Users/kl/Documents/trae_projects/m2/planner_engine/src/grid_map.cpp",
+  "output": "CMakeFiles/planner_engine.dir/src/grid_map.cpp.o"
+},
+{
+  "directory": "/Users/kl/Documents/trae_projects/m2/planner_engine/build",
+  "command": "/usr/bin/c++  -I/Users/kl/Documents/trae_projects/m2/planner_engine/include -O3 -DNDEBUG -std=gnu++17 -arch arm64 -Wall -Wextra -Wpedantic -O3 -o CMakeFiles/planner_engine.dir/src/astar.cpp.o -c /Users/kl/Documents/trae_projects/m2/planner_engine/src/astar.cpp",
+  "file": "/Users/kl/Documents/trae_projects/m2/planner_engine/src/astar.cpp",
+  "output": "CMakeFiles/planner_engine.dir/src/astar.cpp.o"
+},
+{
+  "directory": "/Users/kl/Documents/trae_projects/m2/planner_engine/build",
+  "command": "/usr/bin/c++  -I/Users/kl/Documents/trae_projects/m2/planner_engine/include -O3 -DNDEBUG -std=gnu++17 -arch arm64 -Wall -Wextra -Wpedantic -O3 -o CMakeFiles/planner_engine.dir/src/dstar.cpp.o -c /Users/kl/Documents/trae_projects/m2/planner_engine/src/dstar.cpp",
+  "file": "/Users/kl/Documents/trae_projects/m2/planner_engine/src/dstar.cpp",
+  "output": "CMakeFiles/planner_engine.dir/src/dstar.cpp.o"
+},
+{
+  "directory": "/Users/kl/Documents/trae_projects/m2/planner_engine/build",
+  "command": "/usr/bin/c++  -I/Users/kl/Documents/trae_projects/m2/planner_engine/include -O3 -DNDEBUG -std=gnu++17 -arch arm64 -Wall -Wextra -Wpedantic -O3 -o CMakeFiles/planner_engine.dir/src/planner.cpp.o -c /Users/kl/Documents/trae_projects/m2/planner_engine/src/planner.cpp",
+  "file": "/Users/kl/Documents/trae_projects/m2/planner_engine/src/planner.cpp",
+  "output": "CMakeFiles/planner_engine.dir/src/planner.cpp.o"
+},
+{
+  "directory": "/Users/kl/Documents/trae_projects/m2/planner_engine/build",
+  "command": "/usr/bin/c++  -I/Users/kl/Documents/trae_projects/m2/planner_engine/include -O3 -DNDEBUG -std=gnu++17 -arch arm64 -Wall -Wextra -Wpedantic -O3 -o CMakeFiles/planner_engine.dir/src/conflict_detector.cpp.o -c /Users/kl/Documents/trae_projects/m2/planner_engine/src/conflict_detector.cpp",
+  "file": "/Users/kl/Documents/trae_projects/m2/planner_engine/src/conflict_detector.cpp",
+  "output": "CMakeFiles/planner_engine.dir/src/conflict_detector.cpp.o"
+},
+{
+  "directory": "/Users/kl/Documents/trae_projects/m2/planner_engine/build",
+  "command": "/usr/bin/c++  -I/Users/kl/Documents/trae_projects/m2/planner_engine/include -O3 -DNDEBUG -std=gnu++17 -arch arm64 -Wall -Wextra -Wpedantic -O3 -o CMakeFiles/planner_engine.dir/src/cbs_planner.cpp.o -c /Users/kl/Documents/trae_projects/m2/planner_engine/src/cbs_planner.cpp",
+  "file": "/Users/kl/Documents/trae_projects/m2/planner_engine/src/cbs_planner.cpp",
+  "output": "CMakeFiles/planner_engine.dir/src/cbs_planner.cpp.o"
+}
+]
